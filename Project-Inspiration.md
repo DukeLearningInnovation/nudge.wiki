@@ -11,10 +11,12 @@ If we build a quiz creation side, better analytics, and integrate in a shibbolet
 As for the quiz creation side... : 
 
 * **https://surveyjs.io/ - a diamond in the rough. Open Source quiz builder library. Additional version called "Editor" with a friendly to use UI that has a Commercial License. https://github.com/surveyjs/surveyjs is the open source library for creating and testing (they might also have analytics). https://www.surveyjs.io/Editor/Editor/#ae4f1607-46d1-45dd-b787-5d962ca05e56 is their very powerful Editor which can serve as inspiration but has the Commercial License.**
+    
+    * **THIS THING EVEN INTEGRATES INTO YOUR OWN WEBSITE.**
 
-* **THIS THING EVEN INTEGRATES INTO YOUR OWN WEBSITE.**
-
-* _Question - the Editor for SurveyJS is free to use but not for commercial reasons. As we are not using these quizzes to make any money and CIT is not a for profit business, can we still use this product??_ - Michael has told me in person that our use case is non-commercial and that we can definitely look into using the product. 
+    * _Question - the Editor for SurveyJS is free to use but not for commercial reasons. As we are not using these quizzes to make any money and CIT is not a for profit business, can we still use this product??_ - Michael has told me in person that our use case is non-commercial and that we can definitely look into using the product. 
+    
+    * The library has an MIT Licence (https://github.com/surveyjs/surveyjs/blob/master/LICENSE) and a Creative Commons Non-Commercial License (https://creativecommons.org/licenses/by-nc/3.0/), which I'm pretty sure gives us a lot of flexibility to use and modify the software
 
 * **https://github.com/LimeSurvey/LimeSurvey - open source massive quiz platform, seems to be a lot more powerful than what we need but maybe a good source of inspiration. Lots of different options. Here is their website https://www.limesurvey.org/ . Also uses JS.**
 
@@ -27,6 +29,8 @@ As for the quiz creation side... :
 * https://github.com/tomwalker/django_quiz - a Django based quiz but still interesting to see and there might be ideas that can be leveraged from it too. Test website is http://www.revisemrcp.com/progress 
 
 * https://github.com/zacharytamas/quiz-maker - uses Polymer(!) not sure how it looks though without downloading and running the code. 
+
+    * also doesn't look like it has very many types of questions. All I see are multiple choice and open ended. Could be a good starting point though.
 
 * http://robflaherty.github.io/quiz-generator/ - does not have an MIT license but I like the UX design and also really like the "preview quiz" feature so the Prof can see how their quiz will actually look before they send it out. 
 
