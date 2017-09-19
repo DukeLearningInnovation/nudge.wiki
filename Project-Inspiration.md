@@ -2,7 +2,7 @@ Looking for open source quiz platforms already made that we can leverage large c
 
 I have highlighted the most promising resources. 
 
-* **https://github.com/ThomasBurleson/angularjs-Quizzler This open source quiz app has a huge amount of potential for us to leverage, especially because it is written in Angular. Be sure to try out the app at: http://thomasburleson.github.io/angularjs-Quizzler/#/login putting in any random email address and password. **
+* **https://github.com/ThomasBurleson/angularjs-Quizzler This open source quiz app has a huge amount of potential for us to leverage, especially because it is written in Angular. Be sure to try out the app at: http://thomasburleson.github.io/angularjs-Quizzler/#/login putting in any random email address and password.**
 
 * **https://github.com/UrbanInstitute/quick-quiz - another good quiz UI that uses jQuery. Does not have the same sort of progress tracking as the above. Provides a good backbone for how to input quiz data but this entry capability is also lacking. See demo at: http://urbaninstitute.github.io/quick-quiz/**
 
@@ -10,19 +10,19 @@ If we build a quiz creation side, better analytics, and integrate in a shibbolet
 
 As for the quiz creation side... : 
 
-* **https://surveyjs.io/ - a diamond in the rough. Open Source quiz builder library. Additional version called "Editor" with a friendly to use UI that has a Commercial License. https://github.com/surveyjs/surveyjs is the open source library for creating and testing (they might also have analytics). https://www.surveyjs.io/Editor/Editor/#ae4f1607-46d1-45dd-b787-5d962ca05e56 is their very powerful Editor which can serve as inspiration but has the Commercial License. **
+* **https://surveyjs.io/ - a diamond in the rough. Open Source quiz builder library. Additional version called "Editor" with a friendly to use UI that has a Commercial License. https://github.com/surveyjs/surveyjs is the open source library for creating and testing (they might also have analytics). https://www.surveyjs.io/Editor/Editor/#ae4f1607-46d1-45dd-b787-5d962ca05e56 is their very powerful Editor which can serve as inspiration but has the Commercial License.**
 
-* **THIS THING EVEN INTEGRATES INTO YOUR OWN WEBSITE. **
+* **THIS THING EVEN INTEGRATES INTO YOUR OWN WEBSITE.**
 
 * _Question - the Editor for SurveyJS is free to use but not for commercial reasons. As we are not using these quizzes to make any money and CIT is not a for profit business, can we still use this product??_ - Michael has told me in person that our use case is non-commercial and that we can definitely look into using the product. 
 
-* **https://github.com/LimeSurvey/LimeSurvey - open source massive quiz platform, seems to be a lot more powerful than what we need but maybe a good source of inspiration. Lots of different options. Here is their website https://www.limesurvey.org/ . Also uses JS. **
+* **https://github.com/LimeSurvey/LimeSurvey - open source massive quiz platform, seems to be a lot more powerful than what we need but maybe a good source of inspiration. Lots of different options. Here is their website https://www.limesurvey.org/ . Also uses JS.**
 
 * https://github.com/motherjones/newsquiz - uses Google sheets to create the text for quizzes before converting this into JSON. I am certain that we could do the same for other Spreadsheet software like Excel to give Profs. this functionality option. http://www.motherjones.com/politics/2014/04/quiz-whos-more-metal-cats-or-their-owners/ (demo) Quiz itself doesn't look as pretty... 
 
 * https://github.com/karanveerm/quizgen - this is a basic HTML quiz creator. Adding some pretty CSS elements to it so the creation of web elements is more intuitive would be an easy fix. Only thing it is in Python. 
 
-* **https://github.com/grantnorwood/wp-pro-quiz - this is an even more fancy quiz creator which uses CSS and JS. A lot can be leveraged from this too. **
+* **https://github.com/grantnorwood/wp-pro-quiz - this is an even more fancy quiz creator which uses CSS and JS. A lot can be leveraged from this too.**
 
 * https://github.com/tomwalker/django_quiz - a Django based quiz but still interesting to see and there might be ideas that can be leveraged from it too. Test website is http://www.revisemrcp.com/progress 
 
