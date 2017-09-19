@@ -10,13 +10,15 @@ If we build a quiz creation side, better analytics, and integrate in a shibbolet
 
 As for the quiz creation side... : 
 
-* **https://surveyjs.io/ - a diamond in the rough. Open Source quiz builder library. Additional version called "Editor" with a friendly to use UI that has a Commercial License. https://github.com/surveyjs/surveyjs is the open source library for creating and testing (they might also have analytics). https://www.surveyjs.io/Editor/Editor/#ae4f1607-46d1-45dd-b787-5d962ca05e56 is their very powerful Editor which can serve as inspiration but has the Commercial License.**
+* **https://surveyjs.io/ - a diamond in the rough. Open Source quiz builder library. Additional version called "Editor" with a friendly to use UI that has a Commercial License. https://github.com/surveyjs/surveyjs is the open source library for rendering the survey(they might also have analytics). https://www.surveyjs.io/Editor/Editor/#ae4f1607-46d1-45dd-b787-5d962ca05e56 is their very powerful Editor which can serve as inspiration but has the Commercial License. https://github.com/surveyjs/editor is the open source library for creating and editing surveys.**
     
     * **THIS THING EVEN INTEGRATES INTO YOUR OWN WEBSITE.**
+   
+    * This also looks really flexible because both the survey itself and the survey results are stored as JSON, which would make it pretty easy for us to extract info about how students answered the questions.
 
     * _Question - the Editor for SurveyJS is free to use but not for commercial reasons. As we are not using these quizzes to make any money and CIT is not a for profit business, can we still use this product??_ - Michael has told me in person that our use case is non-commercial and that we can definitely look into using the product. 
     
-    * The library has an MIT Licence (https://github.com/surveyjs/surveyjs/blob/master/LICENSE) and a Creative Commons Non-Commercial License (https://creativecommons.org/licenses/by-nc/3.0/), which I'm pretty sure gives us a lot of flexibility to use and modify the software
+    * The library has an MIT Licence (https://github.com/surveyjs/surveyjs/blob/master/LICENSE) and a Creative Commons Non-Commercial License (https://creativecommons.org/licenses/by-nc/3.0/), which I'm pretty sure gives us a lot of flexibility to use and modify the software so long as we aren't using it commercially.
 
 * **https://github.com/LimeSurvey/LimeSurvey - open source massive quiz platform, seems to be a lot more powerful than what we need but maybe a good source of inspiration. Lots of different options. Here is their website https://www.limesurvey.org/ . Also uses JS.**
 
