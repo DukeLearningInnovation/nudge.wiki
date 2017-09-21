@@ -2,13 +2,7 @@ Looking for open source quiz platforms already made that we can leverage large c
 
 I have highlighted the most promising resources. 
 
-* **https://github.com/ThomasBurleson/angularjs-Quizzler This open source quiz app has a huge amount of potential for us to leverage, especially because it is written in Angular. Be sure to try out the app at: http://thomasburleson.github.io/angularjs-Quizzler/#/login putting in any random email address and password.**
-
-* **https://github.com/UrbanInstitute/quick-quiz - another good quiz UI that uses jQuery. Does not have the same sort of progress tracking as the above. Provides a good backbone for how to input quiz data but this entry capability is also lacking. See demo at: http://urbaninstitute.github.io/quick-quiz/**
-
-If we build a quiz creation side, better analytics, and integrate in a shibboleth login then this should already be a great MVP. 
-
-As for the quiz creation side... : 
+* **https://h5p.org/ - a new open source HTML5 plugin with a huge range of features specifically for flexible e-learning applications on both mobile and web. Seems very promising. Only issue is that it only currently integrates with Wordpress, Drupal, and Moodle. Apparently there is a possible work-around where one can have professors make the quizzes at a Wordpress site before integrating them into Sakai and exporting them elsewhere? Has a huge range of different interactive quiz options and even gamification.**
 
 * **https://surveyjs.io/ - a diamond in the rough. Open Source quiz builder library. Additional version called "Editor" with a friendly to use UI that has a Commercial License. https://github.com/surveyjs/surveyjs is the open source library for rendering the survey(they might also have analytics). https://www.surveyjs.io/Editor/Editor/#ae4f1607-46d1-45dd-b787-5d962ca05e56 is their very powerful Editor which can serve as inspiration but has the Commercial License. https://github.com/surveyjs/editor is the open source library for creating and editing surveys.**
     
@@ -19,6 +13,12 @@ As for the quiz creation side... :
     * _Question - the Editor for SurveyJS is free to use but not for commercial reasons. As we are not using these quizzes to make any money and CIT is not a for profit business, can we still use this product??_ - Michael has told me in person that our use case is non-commercial and that we can definitely look into using the product. 
     
     * The library has an MIT Licence (https://github.com/surveyjs/surveyjs/blob/master/LICENSE) and a Creative Commons Non-Commercial License (https://creativecommons.org/licenses/by-nc/3.0/), which I'm pretty sure gives us a lot of flexibility to use and modify the software so long as we aren't using it commercially.
+
+* **https://github.com/ThomasBurleson/angularjs-Quizzler This open source quiz app has a huge amount of potential for us to leverage, especially because it is written in Angular. Be sure to try out the app at: http://thomasburleson.github.io/angularjs-Quizzler/#/login putting in any random email address and password.**
+
+* **https://github.com/UrbanInstitute/quick-quiz - another good quiz UI that uses jQuery. Does not have the same sort of progress tracking as the above. Provides a good backbone for how to input quiz data but this entry capability is also lacking. See demo at: http://urbaninstitute.github.io/quick-quiz/**
+
+If we build a quiz creation side, better analytics, and integrate in a shibboleth login then this should already be a great MVP. 
 
 * **https://github.com/LimeSurvey/LimeSurvey - open source massive quiz platform, seems to be a lot more powerful than what we need but maybe a good source of inspiration. Lots of different options. Here is their website https://www.limesurvey.org/ . Also uses JS.**
 
@@ -47,7 +47,5 @@ Non-Open Source Inspiration:
 Overall the quiz creation side seems to be more sparse than the quiz testing side which makes sense as it is a lot less exciting for open source developers who can easily make their own quizzes using familiar data entry. 
 
 Resources to still look at:
-
-https://elearningindustry.com/h5p-an-open-source-html5-elearning-authoring-tool - seems like it may be a very interesting mobile based testing application. 
 
 https://elearninfo247.com/2010/09/14/free-quiz-and-test-maker-tools-plus-my-top-3/ - might have some good free and open source options. 
