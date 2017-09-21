@@ -4,6 +4,8 @@ I have highlighted the most promising resources.
 
 * **https://h5p.org/ - a new open source HTML5 plugin with a huge range of features specifically for flexible e-learning applications on both mobile and web. Seems very promising. Only issue is that it only currently integrates with Wordpress, Drupal, and Moodle. Apparently there is a possible work-around where one can have professors make the quizzes at a Wordpress site before integrating them into Sakai and exporting them elsewhere? Has a huge range of different interactive quiz options and even gamification.**
 
+* _have a look here for an example of the huge range of content that they have https://h5p.org/content-types-and-applications._
+
 * **https://surveyjs.io/ - a diamond in the rough. Open Source quiz builder library. Additional version called "Editor" with a friendly to use UI that has a Commercial License. https://github.com/surveyjs/surveyjs is the open source library for rendering the survey(they might also have analytics). https://www.surveyjs.io/Editor/Editor/#ae4f1607-46d1-45dd-b787-5d962ca05e56 is their very powerful Editor which can serve as inspiration but has the Commercial License. https://github.com/surveyjs/editor is the open source library for creating and editing surveys.**
     
     * **THIS THING EVEN INTEGRATES INTO YOUR OWN WEBSITE.**
