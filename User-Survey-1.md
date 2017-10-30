@@ -1,3 +1,5 @@
+Finalized survey: https://duke.qualtrics.com/jfe/form/SV_4Nt7DlqlQdtb4Sp 
+
 Duke Learning Innovation is developing a new way for Professors to send out short quiz questions (not part of your grade!) to students in order to aid them with their learning and memory of the material. 
 
 Paste in an example quiz question screenshot. 
